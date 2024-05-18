@@ -11,4 +11,5 @@
 - Keyword - adicionar arquivos no PDF
 
 ## Qual a diferença entre o click element e o clicar no elemento
-> O click element ele vai apenas clicar no elemento e nada mais, o clicar no elemento é uma keyword que vai esperar o elemento ficar visivel na tela, realizar um scroll na tela caso necessário e ai sim vai realizar o clique no elemento.
+> O click element é uma keyword nativa do selenium, ele vai apenas clicar no elemento e nada mais. O clicar no elemento é uma keyword desenhada para 
+esperar o elemento ficar visivel na tela, realizar um scroll na tela caso necessário e ai sim vai realizar o clique no elemento.
