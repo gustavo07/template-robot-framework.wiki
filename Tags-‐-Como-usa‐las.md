@@ -1,4 +1,4 @@
-As tags dentro da automação é uma forma de rotular aquele cenário de teste para que possa ser identificado de forma unica ou em grupo. Vamos ao exemplo:
+As tags dentro da automação é uma forma de rotular aquele cenário de teste para que possa ser identificado de forma unica ou em grupo. Vamos ao exemplo:\
 ![image](https://github.com/gustavo07/template-robot-framework/assets/13986544/3fe14c1b-ce5a-41ef-b283-f252d3b5a443)
 
 
